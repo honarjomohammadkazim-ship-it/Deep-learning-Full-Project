@@ -1,0 +1,12 @@
+{
+ "n_cxr": 782,
+ "n_other": 438,
+ "cv_auc": 0.9980614044307419,
+ "cxr_kept_pct": 99.36061381074168,
+ "other_rejected_pct": 97.26027397260275,
+ "rejected_by_kind_pct": {
+  "photo": 93.75,
+  "CT slice": 100.0
+ },
+ "reconstruction_error_only_auc": 0.818586576977426
+}

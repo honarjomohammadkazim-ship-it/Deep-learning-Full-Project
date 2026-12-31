@@ -1,0 +1,22 @@
+[
+ {
+  "id": "ts-example",
+  "title": "Abdomen CT (small, fast)",
+  "description": "3 mm abdominal CT, 112 slices. About 30 s.",
+  "files": [
+   "abdomen_ct_totalsegmentator_example.nii.gz"
+  ],
+  "truth": "Teaching example",
+  "source": "TotalSegmentator test data, Apache 2.0, Wasserthal et al. 2023"
+ },
+ {
+  "id": "msd-spleen56",
+  "title": "Abdomen CT, portal venous phase",
+  "description": "Full-resolution clinical CT with expert spleen outline. About 1 minute.",
+  "files": [
+   "abdomen_ct_msd_spleen56.nii.gz"
+  ],
+  "truth": "Expert spleen mask available (used in validation)",
+  "source": "Medical Segmentation Decathlon Task09, CC BY-SA 4.0, Simpson et al. 2019"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "ptbxl-00057",
+  "title": "Normal ECG",
+  "description": "Woman, 26. Sinus rhythm, normal ECG.",
+  "truth": "NORM; SR",
+  "files": [
+   "00057_hr.hea",
+   "00057_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-01737",
+  "title": "Old inferior heart attack",
+  "description": "Man, 67. Inferior myocardial infarction (chronic), ST elevation II, III, aVF.",
+  "truth": "MI (IMI); SR",
+  "files": [
+   "01737_hr.hea",
+   "01737_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-01853",
+  "title": "Inferior + anterior infarction",
+  "description": "Man, 56. Old inferior infarct, left anterior fascicular block.",
+  "truth": "MI (IMI, AMI); CD (LAFB); SR",
+  "files": [
+   "01853_hr.hea",
+   "01853_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00598",
+  "title": "Left bundle branch block in AF",
+  "description": "Man, 81. Atrial fibrillation, left bundle branch block.",
+  "truth": "CD (CLBBB); AFIB",
+  "files": [
+   "00598_hr.hea",
+   "00598_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00299",
+  "title": "Left ventricular hypertrophy",
+  "description": "Man, 59. LVH with strain, widespread ST depression.",
+  "truth": "HYP (LVH); STTC (ISC); SR",
+  "files": [
+   "00299_hr.hea",
+   "00299_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00892",
+  "title": "Sinus tachycardia",
+  "description": "Man, 77. Sinus tachycardia with an extra ventricular beat, otherwise normal.",
+  "truth": "NORM; STACH",
+  "files": [
+   "00892_hr.hea",
+   "00892_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00611",
+  "title": "Sinus bradycardia",
+  "description": "Woman, 63. Sinus bradycardia, otherwise normal.",
+  "truth": "NORM; SBRAD",
+  "files": [
+   "00611_hr.hea",
+   "00611_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-03947",
+  "title": "Fast AF with right bundle branch block",
+  "description": "Man, 70. Atrial fibrillation, complete right bundle branch block, ST depression.",
+  "truth": "CD (CRBBB, LPFB); AFIB",
+  "files": [
+   "03947_hr.hea",
+   "03947_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00218",
+  "title": "First-degree AV block",
+  "description": "Woman, 60. Sinus rhythm, PR interval prolonged (AV block 1st degree).",
+  "truth": "CD (1AVB); SR",
+  "files": [
+   "00218_hr.hea",
+   "00218_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ },
+ {
+  "id": "ptbxl-00452",
+  "title": "AF with LVH and extra beats",
+  "description": "Woman, 78. Atrial fibrillation, LVH, ventricular extra beats.",
+  "truth": "HYP (LVH); STTC; AFIB",
+  "files": [
+   "00452_hr.hea",
+   "00452_hr.dat"
+  ],
+  "source": "PTB-XL v1.0.3 test fold 10 (not used in training), CC BY 4.0, Wagner et al. 2020"
+ }
+]

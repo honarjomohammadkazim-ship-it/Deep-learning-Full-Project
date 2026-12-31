@@ -1,0 +1,510 @@
+{
+ "generated": "2026-11-23 11:54",
+ "ecg": {
+  "n_test": 2158,
+  "classes": [
+   "NORM",
+   "MI",
+   "STTC",
+   "CD",
+   "HYP"
+  ],
+  "models": [
+   {
+    "tag": "super_ensemble",
+    "name": "Ensemble (4 networks, chosen on validation)",
+    "family": "deep learning ensemble",
+    "params": 6377397,
+    "macro_auc": 0.9338929139728886,
+    "macro_f1": 0.7645973411174627,
+    "per_class_auc": {
+     "NORM": 0.9519423697736764,
+     "MI": 0.9342605156037992,
+     "STTC": 0.9417067173812872,
+     "CD": 0.926995992003416,
+     "HYP": 0.9145589751022644
+    },
+    "cpu_ms": 25.08472204208374,
+    "deployed": true,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": null,
+    "epochs_run": null
+   },
+   {
+    "tag": "super_cnn1d_all",
+    "name": "1D CNN",
+    "family": "deep learning",
+    "params": 208133,
+    "macro_auc": 0.9301653042458223,
+    "macro_f1": 0.7523096397258823,
+    "per_class_auc": {
+     "NORM": 0.9479998435850311,
+     "MI": 0.9296992311171416,
+     "STTC": 0.9393101232651366,
+     "CD": 0.9247117736112728,
+     "HYP": 0.9091055496505298
+    },
+    "cpu_ms": 0.7949233055114746,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": 20,
+    "epochs_run": 20
+   },
+   {
+    "tag": "super_resnet1d_all",
+    "name": "ResNet1D",
+    "family": "deep learning",
+    "params": 3284997,
+    "macro_auc": 0.9300399755688911,
+    "macro_f1": 0.7504797609330385,
+    "per_class_auc": {
+     "NORM": 0.9515183114135134,
+     "MI": 0.930426277702397,
+     "STTC": 0.9385034418796615,
+     "CD": 0.9206322056597182,
+     "HYP": 0.9091196411891649
+    },
+    "cpu_ms": 5.107009410858154,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": 13,
+    "epochs_run": 15
+   },
+   {
+    "tag": "super_bilstm_all",
+    "name": "BiLSTM",
+    "family": "deep learning",
+    "params": 725125,
+    "macro_auc": 0.9288607032991759,
+    "macro_f1": 0.7482504635297228,
+    "per_class_auc": {
+     "NORM": 0.9480589336843981,
+     "MI": 0.9255065581184985,
+     "STTC": 0.9395340711497672,
+     "CD": 0.9226580392841892,
+     "HYP": 0.9085459142590266
+    },
+    "cpu_ms": 5.840694904327393,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": 14,
+    "epochs_run": 15
+   },
+   {
+    "tag": "super_seresnet1d_all",
+    "name": "SE-ResNet1D (ours)",
+    "family": "deep learning",
+    "params": 2340518,
+    "macro_auc": 0.9287910384547985,
+    "macro_f1": 0.7519442549607271,
+    "per_class_auc": {
+     "NORM": 0.9503165230690355,
+     "MI": 0.9279500226142017,
+     "STTC": 0.9384741293293171,
+     "CD": 0.9210883214937309,
+     "HYP": 0.9061261957677071
+    },
+    "cpu_ms": 16.63646697998047,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": 15,
+    "epochs_run": 23
+   },
+   {
+    "tag": "super_transformer_all",
+    "name": "CNN + Transformer",
+    "family": "deep learning",
+    "params": 543749,
+    "macro_auc": 0.9263384801563277,
+    "macro_f1": 0.7425683466259345,
+    "per_class_auc": {
+     "NORM": 0.9449115169210582,
+     "MI": 0.9259158751696066,
+     "STTC": 0.9343985123294448,
+     "CD": 0.9185748321105547,
+     "HYP": 0.9078916642509745
+    },
+    "cpu_ms": 2.5463223457336426,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": 12,
+    "epochs_run": 15
+   },
+   {
+    "tag": "super_gradient_boosting_all",
+    "name": "Gradient boosting",
+    "family": "classical ML",
+    "params": null,
+    "macro_auc": 0.9161321343729508,
+    "macro_f1": 0.7318005637916907,
+    "per_class_auc": {
+     "NORM": 0.9367092897456952,
+     "MI": 0.8942706919945725,
+     "STTC": 0.9329352298162571,
+     "CD": 0.9149574453631459,
+     "HYP": 0.9017880149450833
+    },
+    "cpu_ms": null,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": null,
+    "epochs_run": null
+   },
+   {
+    "tag": "super_random_forest_all",
+    "name": "Random forest",
+    "family": "classical ML",
+    "params": null,
+    "macro_auc": 0.9020537213490689,
+    "macro_f1": 0.7036996913506643,
+    "per_class_auc": {
+     "NORM": 0.9320342201193099,
+     "MI": 0.8589812302125736,
+     "STTC": 0.9248109633628296,
+     "CD": 0.902161940530259,
+     "HYP": 0.8922802525203724
+    },
+    "cpu_ms": null,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": null,
+    "epochs_run": null
+   },
+   {
+    "tag": "super_logreg_all",
+    "name": "Logistic regression",
+    "family": "classical ML",
+    "params": null,
+    "macro_auc": 0.8810285112727329,
+    "macro_f1": 0.6818374120471602,
+    "per_class_auc": {
+     "NORM": 0.9144132048992644,
+     "MI": 0.8385945273631842,
+     "STTC": 0.9050507869247265,
+     "CD": 0.8784050987927488,
+     "HYP": 0.8686789383837407
+    },
+    "cpu_ms": null,
+    "deployed": false,
+    "classes": [
+     "NORM",
+     "MI",
+     "STTC",
+     "CD",
+     "HYP"
+    ],
+    "best_epoch": null,
+    "epochs_run": null
+   }
+  ]
+ },
+ "ecg_deployed": {
+  "per_class": {
+   "NORM": {
+    "n_pos": 963,
+    "auc": 0.9519423697736764,
+    "ap": 0.9362354868208695,
+    "f1": 0.8660405338606031,
+    "sensitivity": 0.9096573208722741,
+    "specificity": 0.8460251046025105,
+    "ppv": 0.8264150943396227,
+    "threshold": 0.58,
+    "tp": 876,
+    "fp": 184,
+    "tn": 1011,
+    "fn": 87
+   },
+   "MI": {
+    "n_pos": 550,
+    "auc": 0.9342605156037992,
+    "ap": 0.8507020536075265,
+    "f1": 0.7683235046335299,
+    "sensitivity": 0.8290909090909091,
+    "specificity": 0.8874378109452736,
+    "ppv": 0.7158555729984302,
+    "threshold": 0.33999999999999997,
+    "tp": 456,
+    "fp": 181,
+    "tn": 1427,
+    "fn": 94
+   },
+   "STTC": {
+    "n_pos": 521,
+    "auc": 0.9417067173812872,
+    "ap": 0.8456819602895949,
+    "f1": 0.7772768259693418,
+    "sensitivity": 0.8272552783109405,
+    "specificity": 0.9040928527794746,
+    "ppv": 0.7329931972789115,
+    "threshold": 0.5399999999999999,
+    "tp": 431,
+    "fp": 157,
+    "tn": 1480,
+    "fn": 90
+   },
+   "CD": {
+    "n_pos": 496,
+    "auc": 0.926995992003416,
+    "ap": 0.8583347535167563,
+    "f1": 0.7763713080168776,
+    "sensitivity": 0.7419354838709677,
+    "specificity": 0.9494584837545126,
+    "ppv": 0.8141592920353983,
+    "threshold": 0.49999999999999994,
+    "tp": 368,
+    "fp": 84,
+    "tn": 1578,
+    "fn": 128
+   },
+   "HYP": {
+    "n_pos": 262,
+    "auc": 0.9145589751022644,
+    "ap": 0.6940232299260507,
+    "f1": 0.634974533106961,
+    "sensitivity": 0.7137404580152672,
+    "specificity": 0.9261603375527426,
+    "ppv": 0.5718654434250765,
+    "threshold": 0.4599999999999999,
+    "tp": 187,
+    "fp": 140,
+    "tn": 1756,
+    "fn": 75
+   }
+  },
+  "thresholds": [
+   0.58,
+   0.33999999999999997,
+   0.5399999999999999,
+   0.49999999999999994,
+   0.4599999999999999
+  ]
+ },
+ "ablation": [
+  {
+   "tag": "ablation_full",
+   "name": "Full model",
+   "macro_auc": 0.9311894693306852,
+   "delta": null
+  },
+  {
+   "tag": "ablation_noaug",
+   "name": "No data augmentation",
+   "macro_auc": 0.9271715789548705,
+   "delta": -0.004017890375814792
+  },
+  {
+   "tag": "ablation_nose",
+   "name": "No SE attention",
+   "macro_auc": 0.9298601889263238,
+   "delta": -0.0013292804043614215
+  },
+  {
+   "tag": "ablation_limb6",
+   "name": "6 limb leads only",
+   "macro_auc": 0.8973749481905579,
+   "delta": -0.033814521140127396
+  },
+  {
+   "tag": "ablation_lead1",
+   "name": "Lead I only (smartwatch-like)",
+   "macro_auc": 0.8398973028547078,
+   "delta": -0.09129216647597749
+  }
+ ],
+ "other": [
+  {
+   "title": "ECG rhythm model (PTB-XL test fold)",
+   "rows": [
+    [
+     "Macro AUC",
+     "0.952"
+    ],
+    [
+     "SR",
+     "AUC 0.960, sens 0.97, spec 0.76 (n=1674)"
+    ],
+    [
+     "AFIB",
+     "AUC 0.991, sens 0.91, spec 0.99 (n=152)"
+    ],
+    [
+     "STACH",
+     "AUC 0.997, sens 0.94, spec 1.00 (n=82)"
+    ],
+    [
+     "SARRH",
+     "AUC 0.934, sens 0.60, spec 0.98 (n=77)"
+    ],
+    [
+     "SBRAD",
+     "AUC 0.967, sens 0.50, spec 1.00 (n=64)"
+    ],
+    [
+     "PACE",
+     "AUC 0.959, sens 0.68, spec 1.00 (n=28)"
+    ],
+    [
+     "SVARR",
+     "AUC 0.947, sens 0.50, spec 1.00 (n=14)"
+    ],
+    [
+     "AFLT",
+     "AUC 0.862, sens 0.71, spec 1.00 (n=7)"
+    ]
+   ],
+   "note": "Rhythm classes with fewer than 5 test cases are not shown."
+  },
+  {
+   "title": "ECG intervals vs cardiologists (LUDB, 100 held-out ECGs)",
+   "rows": [
+    [
+     "PR interval",
+     "MAE 8.3 ms, bias -0.2 ms, 93.1% within 20 ms (NeuroKit2: MAE 49.5 ms)"
+    ],
+    [
+     "QRS interval",
+     "MAE 11.5 ms, bias +3.6 ms, 92.9% within 20 ms (NeuroKit2: MAE 48.2 ms)"
+    ],
+    [
+     "QT interval",
+     "MAE 19.5 ms, bias +9.7 ms, 69.7% within 20 ms (NeuroKit2: MAE 44.1 ms)"
+    ]
+   ],
+   "note": "Thresholds were tuned on LUDB records 1-100 only. Expert value = earliest onset / latest offset over 12 leads."
+  },
+  {
+   "title": "Chest X-ray on an outside dataset (699 images)",
+   "rows": [
+    [
+     "Pneumonia vs no finding, AUC",
+     "0.775 (95% CI 0.636-0.888)"
+    ],
+    [
+     "Cases",
+     "669 pneumonia, 18 no finding"
+    ],
+    [
+     "Sensitivity / specificity at 0.70",
+     "0.52 / 0.83"
+    ],
+    [
+     "Sensitivity / specificity at 0.50",
+     "0.92 / 0.44"
+    ],
+    [
+     "Findings per normal film",
+     "6.6 at 0.50+, 0.4 at 0.70+ (why the app uses 0.70 for 'likely')"
+    ],
+    [
+     "Quality gate (5-fold, grouped)",
+     "AUC 0.998; X-rays kept 99.4%, photos rejected 94%, CT slices rejected 100%"
+    ],
+    [
+     "Autoencoder error alone",
+     "AUC 0.819"
+    ],
+    [
+     "Heart / both lungs outlined",
+     "99% / 99%"
+    ]
+   ],
+   "note": "Pretrained TorchXRayVision models; this dataset was not used to train them. Only 18 films have no finding, so the confidence interval is wide; most images are COVID-era AP films."
+  },
+  {
+   "title": "CT organ outline vs expert (MSD spleen, 41 CT scans)",
+   "rows": [
+    [
+     "Dice, mean",
+     "0.937"
+    ],
+    [
+     "Dice, median / lowest",
+     "0.943 / 0.843"
+    ],
+    [
+     "Volume error, mean",
+     "4.8 mL"
+    ],
+    [
+     "Volume correlation",
+     "0.998"
+    ],
+    [
+     "Time per scan (CPU)",
+     "58 s"
+    ]
+   ],
+   "note": "TotalSegmentator (pretrained, fast mode) was not trained on these expert outlines."
+  }
+ ],
+ "figures": [
+  {
+   "file": "ecg_roc.png",
+   "title": "ECG model in the app (Ensemble (4 networks, chosen on validation)): ROC curves on the PTB-XL test fold"
+  },
+  {
+   "file": "ecg_training.png",
+   "title": "SE-ResNet1D training curves (early stopping keeps the best validation epoch)"
+  },
+  {
+   "file": "delineation_bland_altman.png",
+   "title": "PR / QRS / QT agreement with cardiologists (LUDB records 101-200)"
+  },
+  {
+   "file": "xray_eval.png",
+   "title": "Chest X-ray: pneumonia ROC and quality gate (covid-chestxray-dataset)"
+  },
+  {
+   "file": "ct_spleen.png",
+   "title": "CT spleen: app vs expert outline (MSD Task09)"
+  }
+ ]
+}

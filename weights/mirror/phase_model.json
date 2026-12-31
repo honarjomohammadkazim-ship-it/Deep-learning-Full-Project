@@ -1,0 +1,14 @@
+{
+ "model": "TCN",
+ "kind": "tcn",
+ "window_s": 1.0,
+ "f1": 0.7395073191916519,
+ "f1_sd": 0.043486633170418974,
+ "accuracy": 0.7983448092399371,
+ "rep_mae": 0.35357142857142854,
+ "params": 104004,
+ "latency_ms": 0.72,
+ "method": "5-fold cross-validation by person, 20 people",
+ "data": "Dual-View Squat Movement Dataset, front and side cameras",
+ "chosen_by": "smallest repetition error, then phase F1"
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "normal-f",
+  "title": "Normal chest (woman)",
+  "description": "PA view, reported as no finding.",
+  "files": [
+   "2c35005f.jpg"
+  ],
+  "truth": "No finding",
+  "source": "covid-chestxray-dataset (Cohen et al. 2020), CC BY 3.0, ml-workgroup repository"
+ },
+ {
+  "id": "normal-m",
+  "title": "Normal chest (man)",
+  "description": "PA view, reported as no finding.",
+  "files": [
+   "ada8c494.jpg"
+  ],
+  "truth": "No finding",
+  "source": "covid-chestxray-dataset (Cohen et al. 2020), CC BY 3.0, ml-workgroup repository"
+ },
+ {
+  "id": "ards",
+  "title": "Severe ARDS (both lungs white)",
+  "description": "Portable AP film with tubes and lines; severe diffuse opacity.",
+  "files": [
+   "ARDSSevere.png"
+  ],
+  "truth": "Pneumonia / ARDS",
+  "source": "covid-chestxray-dataset (Cohen et al. 2020), CC BY-SA, Wikimedia Commons"
+ },
+ {
+  "id": "pcp",
+  "title": "Pneumocystis pneumonia",
+  "description": "PA view, fungal pneumonia.",
+  "files": [
+   "pneumocystis-pneumonia-1.jpg"
+  ],
+  "truth": "Pneumonia (Pneumocystis)",
+  "source": "covid-chestxray-dataset (Cohen et al. 2020), CC BY, Radiopaedia"
+ },
+ {
+  "id": "covid-heart",
+  "title": "COVID-19 pneumonia, large heart shadow",
+  "description": "PA view; check the cardiothoracic ratio.",
+  "files": [
+   "2168a917.jpg"
+  ],
+  "truth": "Pneumonia (COVID-19)",
+  "source": "covid-chestxray-dataset (Cohen et al. 2020), CC BY 3.0, ml-workgroup repository"
+ },
+ {
+  "id": "not-xray",
+  "title": "Not an X-ray (quality gate test)",
+  "description": "An ordinary photo. The app should refuse to read it.",
+  "files": [
+   "not_an_xray_astronaut.jpg"
+  ],
+  "truth": "Must be rejected",
+  "source": "NASA photo, public domain (scikit-image sample)"
+ }
+]

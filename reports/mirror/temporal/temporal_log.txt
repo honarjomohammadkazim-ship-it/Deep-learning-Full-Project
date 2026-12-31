@@ -1,0 +1,46 @@
+Side recordings left out (could not be matched in time to the front one): [(14, 0.76)]
+39 recordings, 17482 frames at 30 per second, 20 people
+Reference reps (picture hip height) vs 3D knee angle count: same for 16 of 20 front recordings; counts [5, 5, 5, 5, 5, 5, 5, 5, 4, 5, 5, 5, 5, 5, 5, 5, 4, 5, 5, 5]
+fold 1 mlp          trained in     5 s
+fold 1 cnn          trained in    11 s
+fold 1 gru          trained in    34 s
+fold 1 tcn          trained in    31 s
+fold 1 transformer  trained in   134 s
+fold 1 done: mlp F1 0.702, cnn F1 0.692, gru F1 0.623, tcn F1 0.723, transformer F1 0.764, random_forest F1 0.714, grad_boost F1 0.705, rule F1 0.636
+fold 2 mlp          trained in     5 s
+fold 2 cnn          trained in    16 s
+fold 2 gru          trained in    27 s
+fold 2 tcn          trained in    63 s
+fold 2 transformer  trained in   101 s
+fold 2 done: mlp F1 0.681, cnn F1 0.736, gru F1 0.724, tcn F1 0.722, transformer F1 0.700, random_forest F1 0.768, grad_boost F1 0.781, rule F1 0.541
+fold 3 mlp          trained in     3 s
+fold 3 cnn          trained in    22 s
+fold 3 gru          trained in    35 s
+fold 3 tcn          trained in    23 s
+fold 3 transformer  trained in    58 s
+fold 3 done: mlp F1 0.703, cnn F1 0.724, gru F1 0.725, tcn F1 0.677, transformer F1 0.713, random_forest F1 0.719, grad_boost F1 0.728, rule F1 0.504
+fold 4 mlp          trained in     5 s
+fold 4 cnn          trained in    24 s
+fold 4 gru          trained in    42 s
+fold 4 tcn          trained in    38 s
+fold 4 transformer  trained in    42 s
+fold 4 done: mlp F1 0.741, cnn F1 0.783, gru F1 0.800, tcn F1 0.782, transformer F1 0.772, random_forest F1 0.798, grad_boost F1 0.800, rule F1 0.603
+fold 5 mlp          trained in     4 s
+fold 5 cnn          trained in    11 s
+fold 5 gru          trained in    16 s
+fold 5 tcn          trained in    30 s
+fold 5 transformer  trained in    32 s
+fold 5 done: mlp F1 0.791, cnn F1 0.826, gru F1 0.811, tcn F1 0.795, transformer F1 0.793, random_forest F1 0.806, grad_boost F1 0.785, rule F1 0.587
+App pose-classifier counter on people 17-20: rep MAE 0.75; TCN phase counter on the same videos: 0.12
+ablation main: 3D, 1 s window, mirror augmentation F1 0.740 ± 0.043
+ablation 3D, no augmentation              F1 0.757 ± 0.028
+ablation 3D + One Euro smoothing, no augmentation F1 0.725 ± 0.034
+ablation 2D picture points, no augmentation F1 0.748 ± 0.047
+ablation 3D, 0.5 s window                 F1 0.753 ± 0.024
+ablation 3D, 2 s window                   F1 0.755 ± 0.027
+  autoencoder fold [1, 2, 3, 4]: knee_valgus 0.707, forward_lean 0.642, heel_lift 0.502, hip_shift 0.505
+  autoencoder fold [5, 6, 7, 8]: knee_valgus 0.648, forward_lean 0.568, heel_lift 0.511, hip_shift 0.529
+  autoencoder fold [9, 10, 11, 12]: knee_valgus 0.641, forward_lean 0.563, heel_lift 0.505, hip_shift 0.566
+  autoencoder fold [13, 14, 15, 16]: knee_valgus 0.627, forward_lean 0.580, heel_lift 0.525, hip_shift 0.577
+  autoencoder fold [17, 18, 19, 20]: knee_valgus 0.606, forward_lean 0.572, heel_lift 0.502, hip_shift 0.544
+Live model: cnn, saved to /home/user/lifexray/SYLX/weights/mirror/phase_model.pt
